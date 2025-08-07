@@ -1,0 +1,17 @@
+{
+"Pre Carriage" : [
+"GlobalGate Logistics", "PreShip Solutions", "CargoPath Forwarding", "FirstMove Freight", "OriginLink Transport", "ProStart Freightways", "IntraMove Solutions", "PrimeLink Pre-Carriage", "NextStep Transport", "Clearway Logistics", "EarlyStage Shipping", "CrossBorder Carriers", "ProRoute Freight", "FirstLeg Logistics", "LeadTime Shipping"
+],
+"Insurance Notes" : [
+"[Cargo Insurance] : Covers loss, damage or theft during transit", "[Marine Insurance] : Protects goods transported by sea from damage or theft", "[Transit Insurance] : Covers goods across borders, including all transport modes", "[Customs & Import Insurance] : Covers delays or issues with customs clearance", "[War Risk Insurance] : Covers losses from war, terrorism or political unrest", "[Export Insurance] : Protects goods during export and delivery", "[Liability Insurance] : Covers liability for lost or damaged goods during transit", "[Incoterms & Insurance] : Insurance depends on Incoterms", "[Contingency Insurance] : Covers unexpected delays or damages during transport"
+],
+"Shipping Terms" : [
+"Ex Works (EXW)", "Free Carrier (FCA)", "Free on Board (FOB)", "Cost Insurance and Freight (CIF)", "Delivered Duty Paid (DDP)", "Bill of Landing", "Commercial Invoice", "Custom Fees", "Carriage Paid to (CPT)", "Carriage and Insurance Paid To (CIP)", "Delivered at Place (DAP)", "Delivered at Place Unloaded (DPU)", "Free Alongside Ship (FAS)", "Cost and Freight (CFR)"
+],
+"Vessels" : [
+"Andreas Miaoulis", "Antonis", "Agios Nikolas", "Ioannis Kapodistrias", "Irini N. Lemos", "Konstantinos Kanaris", "Kyrakatingo", "Lord Byron", "Maria P. Lemos", "Pantelis", "Papalemos", "Spyros"
+],
+"Feeder Vessels" : [
+"X-Press Feeders", "Unifeeder", "Sea Lead Shipping"
+]
+}

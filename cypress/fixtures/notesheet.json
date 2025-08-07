@@ -1,0 +1,70 @@
+{
+    "Notesheets": [
+      {
+        "Subject": "Request for Purchase Approval",
+        "Body": [
+          "Purpose_of_Purchase\": \"Describe the necessity of the purchase (e.g., replenishment of stock, new project requirement, equipment upgrade).",
+          "Details_of_Items_Services\": \"List the items or services being requested for purchase, including quantities, specifications, and unit prices.",
+          "Estimated_Cost\": \"Include the estimated cost of the purchase or the total amount.",
+          "Approval_Request\": \"Request for approval from the appropriate authority (e.g., department head, finance team).",
+          "Justification\": \"Provide the rationale behind the purchase decision (e.g., cost savings, operational needs)."
+    ]
+      },
+      {
+        "Subject": "Vendor Selection and Purchase Order",
+        "Body": [
+          "Purpose\": \"Outline the reasons for choosing the selected vendor(s).",
+          "Vendor_Details\": \"Include the name of the vendor, contact details, and relevant qualifications.",
+          "Product_Service_Details\": \"Mention the products/services being purchased, along with terms of delivery, warranties, etc.",
+          "Cost_Analysis\": \"Provide a comparison of vendors (if applicable) and the final decision for the chosen vendor.",
+          "Terms_Conditions\": \"Specify the terms such as delivery timelines, payment terms, and any additional conditions."
+    ]
+      },
+      {
+        "Subject": "Purchase Order Confirmation",
+        "Body": [
+          "Order_Details\": \"Confirm the order placement with the vendor, including order number, product/service descriptions, quantities, and price.",
+          "Delivery_Details\": \"Specify the expected delivery date and shipping address.",
+          "Payment_Terms\": \"Outline the agreed payment schedule or conditions.",
+          "Follow_up_Actions\": \"Any necessary follow-up actions that are needed, such as tracking delivery or confirming shipment."
+        ]
+      },
+      {
+        "Subject": "Goods Receipt and Quality Inspection",
+        "Body": [
+          "Received_Items\": \"Confirm receipt of goods or services, specifying the quantities and condition of the items.",
+          "Inspection_Results\": \"Document the results of the quality check or inspection (e.g., any discrepancies or damages).",
+          "Approval_Discrepancy_Resolution\": \"State whether the items are approved for use or if discrepancies have been noted and require resolution.",
+          "Vendor_Communication\": \"If applicable, include information on how the vendor has been informed of the discrepancies and any next steps."
+        ]
+      },
+      {
+        "Subject": "Invoice Processing and Payment Approval",
+        "Body": [
+          "Invoice_Details\": \"Include the invoice number, date, vendor information, and the total amount.",
+          "Goods_Services_Received\": \"Confirm that the goods or services have been received in good condition, as per the purchase order.",
+          "Payment_Terms\": \"Outline the agreed payment terms and any deductions or adjustments.",
+          "Payment_Authorization\": \"Request approval for processing payment, along with the necessary signatures."
+        ]
+      },
+      {
+        "Subject": "Budget vs. Actual Comparison for Purchase",
+        "Body": [
+          "Purchase_Overview\": \"Summarize the total purchases made for a particular period.",
+          "Budgeted_vs_Actual_Expenditure\": \"Provide a comparison of budgeted amounts and actual spending, including variances.",
+          "Expenditure_Justification\": \"Explain any differences between the budgeted and actual amounts (e.g., price increases, additional purchases).",
+          "Recommendations_Actions\": \"If required, propose corrective actions or adjustments to the purchasing process."
+        ]
+      },
+      {
+        "Subject": "Purchase Return or Exchange Request",
+        "Body": [
+          "Reason_for_Return_Exchange\": \"Describe the reason why the item or service needs to be returned or exchanged (e.g., defect, incorrect order).",
+          "Item_Details\": \"Provide details such as product codes, quantities, and any supporting documentation like receipts or order numbers.",
+          "Action_Request\": \"Request the necessary action from the vendor or the purchasing team for return, exchange, or replacement.",
+          "Vendor_Communication\": \"Mention any communication with the vendor regarding the issue and the expected resolution timeline."
+        ]
+      }
+    ]
+  }
+  

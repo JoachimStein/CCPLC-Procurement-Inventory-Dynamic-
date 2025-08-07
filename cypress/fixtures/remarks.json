@@ -1,0 +1,87 @@
+{
+    "procurementRemarks": [
+      {
+        "category": "Budget Justification",
+        "remarks": [
+          "This purchase is essential to meet the operational requirements for the upcoming project.",
+          "Requested due to budget approval for Q2 expansion plans.",
+          "This item is necessary to ensure continued workflow after recent equipment failure."
+        ]
+      },
+      {
+        "category": "Supplier Information",
+        "remarks": [
+          "Vendor has been identified and is offering competitive pricing.",
+          "Preferred supplier has been contacted, awaiting quote.",
+          "Order placed with our approved vendor for timely delivery."
+        ]
+      },
+      {
+        "category": "Urgency and Priority",
+        "remarks": [
+          "This purchase is urgent and needs to be processed immediately.",
+          "Due to production delays, this order is high priority.",
+          "Requesting expedited shipping to avoid project delays."
+        ]
+      },
+      {
+        "category": "Quantity and Specifications",
+        "remarks": [
+          "Requested quantity is based on previous usage and forecasted needs.",
+          "The specifications for this item are based on the standard equipment for our department.",
+          "Ordered a larger quantity to ensure availability and avoid future shortages."
+        ]
+      },
+      {
+        "category": "Approval or Recommendations",
+        "remarks": [
+          "Recommended by the department head as critical for the project.",
+          "Approval received from the finance department for the purchase.",
+          "Quote reviewed and approved by the technical team for product compatibility."
+        ]
+      },
+      {
+        "category": "Issues and Concerns",
+        "remarks": [
+          "Requesting alternative suppliers due to previous supplier issues.",
+          "Product replacement due to defect in the previously ordered batch.",
+          "Awaiting final confirmation of the product specifications from the vendor."
+        ]
+      },
+      {
+        "category": "Compliance or Policy",
+        "remarks": [
+          "This purchase is in compliance with the department’s yearly procurement plan.",
+          "Aligned with the sustainability policy for eco-friendly products.",
+          "Item complies with all industry standards and safety regulations."
+        ]
+      },
+      {
+        "category": "Delivery and Lead Time",
+        "remarks": [
+          "Requested for delivery within 2 weeks to meet the production deadline.",
+          "Please ensure delivery is scheduled to avoid disruption in operations.",
+          "Delivery time to be confirmed with the supplier upon order approval."
+        ]
+      },
+      {
+        "category": "Other Clarifications",
+        "remarks": [
+          "Requisition is for a new project, and these materials will be used in the setup phase.",
+          "This item is part of a recurring purchase for operational needs.",
+          "Replacement of old equipment that is no longer functioning properly."
+        ]
+      },
+      {
+        "category": "Generic Remarks",
+        "remarks": [
+          "This item is critical for maintaining the production line.",
+          "Please process this request as soon as possible to prevent any work stoppages.",
+          "Requesting approval for this purchase to keep up with the department’s growth.",
+          "This purchase is essential for meeting the quarterly objectives.",
+          "This item is needed to fulfill customer orders in a timely manner."
+        ]
+      }
+    ]
+  }
+  
